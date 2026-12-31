@@ -15,26 +15,6 @@ This project is a Flask-based web application that allows users to input details
 - **HTML/CSS**: For structuring and styling the web interface.
 - **Pandas**: Used for data manipulation before making predictions.
 - **Scikit-learn**: For building and utilizing the linear regression model.
-
-## Project Structure
-
-/your-project-directory
- │ 
- ├── api/ 
- │    └── app.py # Main Flask application file
- ├── models/
- │    └── model.py # Contains the machine learning model 
- │    └── init.py
- ├── data/
- │    └── car_insurance_premium_dataset.csv # Contains the dataset needed for the model
- │    └── init.py
- ├── static/
- │    └── style.css # CSS file for styling the web interface
- ├── templates/
- │    └── index.html # Main HTML file for the web interface
- │── README.md # This file
-
-
  
 ## Setup and Running the Project
 
